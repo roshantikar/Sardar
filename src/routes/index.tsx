@@ -27,7 +27,7 @@ const rows: [string, string][] = [
   ["Name Of Mother", "NA"],
   ["Name Of Father", "NA"],
   ["Place of Death", "KAJEGAON,/ काजेगाव, "],
-  ["Registration Date", "20-12-2025"],
+  ["Registration Date", "30-05-2025"],
   ["Registration Unit Name", "GRAM PANCHAYAT, KAJEGAON"],
   
   ["Registration Unit Code", "03188"],
