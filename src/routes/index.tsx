@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
 
 const rows: [string, string][] = [
   ["Registration Number", "03"],
-  ["NAME", "SARDAESIHA LALSIHA PAWAR"],
+  ["NAME", "SARDARSINH LALSINH PAVAR"],
   ["GENDER", "MALE"],
   ["DOD", "21-05-2025"],
   ["Name Of Mother", "NA"],
